@@ -1,16 +1,12 @@
 {
-  "version": "1.1.0",
-  "versionCode": 11,
-  "downloadUrl": "https://api.skystorage.ir/download.php?s=ece012c8e626b93e.924380dcd6018bb42ab5",
-  "mandatory": false,
-  "title": "AMK Music 1.1.0 منتشر شد!",
-  "description": "تجربه‌ای جدید از موسیقی با امکانات تازه.",
-  "features": [
-    "تم اختصاصی",
-    "آمار شنیدن موسیقی",
-    "ویجت‌های پیشرفته",
-    "تم پویا بر اساس کاور",
-    "ویرایش اطلاعات موسیقی"
-  ],
-  "footer": "و کلی ویژگی و بهبود دیگر!"
+  "version": "1.2.0",
+  "versionCode": 3,
+  "apkUrl": "YOUR_APK_DOWNLOAD_LINK",
+  "fileSize": 100748370,
+  "changelog": [
+    "رفع برخی باگ‌ها",
+    "اضافه شدن ۱۴ تم",
+    "اضافه شدن Lyrics",
+    "بهبود عملکرد"
+  ]
 }
