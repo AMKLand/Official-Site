@@ -3,30 +3,14 @@
   "versionCode": 11,
   "downloadUrl": "https://api.skystorage.ir/download.php?s=ece012c8e626b93e.924380dcd6018bb42ab5",
   "mandatory": false,
-  "releaseNotes": {
-    "fa": {
-      "title": "AMK Music 1.1.0 منتشر شد!",
-      "description": "تجربه‌ای جدید از موسیقی با امکانات بیشتر و طراحی بهتر.",
-      "features": [
-        "تم اختصاصی با رنگ دلخواه",
-        "آمار شنیدن موسیقی",
-        "ویجت‌های پیشرفته",
-        "تم پویا بر اساس کاور آهنگ",
-        "ویرایش اطلاعات و کاور موسیقی"
-      ],
-      "footer": "و کلی ویژگی و بهبود دیگر!"
-    },
-    "en": {
-      "title": "AMK Music 1.1.0 Released!",
-      "description": "A new music experience with more features and an improved design.",
-      "features": [
-        "Custom Themes",
-        "Listening Statistics",
-        "Advanced Widgets",
-        "Dynamic Album Themes",
-        "Music Metadata and Cover Editor"
-      ],
-      "footer": "And many more features and improvements!"
-    }
-  }
+  "title": "AMK Music 1.1.0 منتشر شد!",
+  "description": "تجربه‌ای جدید از موسیقی با امکانات تازه.",
+  "features": [
+    "تم اختصاصی",
+    "آمار شنیدن موسیقی",
+    "ویجت‌های پیشرفته",
+    "تم پویا بر اساس کاور",
+    "ویرایش اطلاعات موسیقی"
+  ],
+  "footer": "و کلی ویژگی و بهبود دیگر!"
 }
