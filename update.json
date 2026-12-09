@@ -1,11 +1,79 @@
 {
-  "version": "1.9.0",
-  "versionCode": 999,
-  "apkUrl": "",
-  "fileSize": 0,
-  "changelog": [
-    "این یک پیام موز از طرف AMK Land است",
-    "ارتباط آنلاین برنامه با موفقیت آزمایش شد",
-    "توت فرنگی بدون انتشار APK  جدید تغییر عه کردند"
-  ]
+  "version": "1.1.0",
+  "versionCode": 11,
+  "downloadUrl": "https://api.skystorage.ir/download.php?s=ece012c8e626b93e.924380dcd6018bb42ab5",
+  "releaseDate": "2026-12-09",
+  "mandatory": false,
+  "releaseNotes": {
+    "fa": {
+      "title": "نسخه 1.1.0 منتشر شد!",
+      "subtitle": "تجربه‌ای جدید از موسیقی",
+      "description": "نسخه جدید AMK Music با امکانات تازه، طراحی بهبودیافته و تجربه‌ای روان‌تر منتشر شد.",
+      "features": [
+        {
+          "title": "تم اختصاصی",
+          "description": "شخصی‌سازی ظاهر برنامه با انتخاب رنگ دلخواه."
+        },
+        {
+          "title": "آمار شنیدن موسیقی",
+          "description": "مشاهده آمار گوش دادن به موسیقی به‌صورت روزانه، هفتگی و ماهانه."
+        },
+        {
+          "title": "ویجت‌های پیشرفته",
+          "description": "دسترسی سریع‌تر به کنترل‌های موسیقی با ویجت‌های جدید."
+        },
+        {
+          "title": "تم پویا بر اساس کاور",
+          "description": "هماهنگی رنگ محیط برنامه با کاور آهنگ در حال پخش."
+        },
+        {
+          "title": "ویرایش اطلاعات موسیقی",
+          "description": "ویرایش اطلاعات آهنگ‌ها و تغییر تصویر کاور."
+        }
+      ],
+      "improvements": [
+        "بهبود عملکرد بخش‌های مختلف برنامه.",
+        "بهینه‌سازی رابط کاربری و انیمیشن‌ها.",
+        "رفع تعدادی از مشکلات نسخه قبلی.",
+        "بهبود تجربه کلی پخش موسیقی."
+      ],
+      "footer": "و کلی ویژگی و بهبود دیگر!",
+      "developer": "توسعه‌یافته توسط AMK Land"
+    },
+    "en": {
+      "title": "AMK Music 1.1.0 Released!",
+      "subtitle": "A New Music Experience",
+      "description": "The new version of AMK Music is here with exciting features, an improved design, and a smoother experience.",
+      "features": [
+        {
+          "title": "Custom Theme",
+          "description": "Personalize the app with your own preferred colors."
+        },
+        {
+          "title": "Listening Statistics",
+          "description": "Track your music listening activity daily, weekly, and monthly."
+        },
+        {
+          "title": "Advanced Widgets",
+          "description": "Enjoy faster access to music controls with new widgets."
+        },
+        {
+          "title": "Dynamic Album Theme",
+          "description": "Automatically adapt the app colors to the currently playing album cover."
+        },
+        {
+          "title": "Music Editor",
+          "description": "Edit music metadata and customize album artwork."
+        }
+      ],
+      "improvements": [
+        "Improved overall application performance.",
+        "Optimized user interface and animations.",
+        "Fixed several issues from the previous version.",
+        "Enhanced the overall music playback experience."
+      ],
+      "footer": "And many more features and improvements!",
+      "developer": "Developed by AMK Land"
+    }
+  }
 }
